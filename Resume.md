@@ -1,6 +1,6 @@
 # Shared Westover
 
-#### sharedwestover@gmail.com  | 951-316-0633 | Austin, TX | [https://www.linkedin.com/in/sharedwestover001/](Linkedin)
+#### sharedwestover@gmail.com  | 951-316-0633 | Austin, TX | [Linkedin](https://www.linkedin.com/in/sharedwestover001/)
 ## Experience
 
 2K Games – Austin, Texas			 		
