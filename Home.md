@@ -1,6 +1,6 @@
 # Shared Westover
 
-Hello, I am currently a <b>Senior Data Analyst in Test</b> at 2K Games. I am familiar with many different data technologies, such as ```SQL, Python, Databricks, Snowflake, Airflow,Pandas, Scikit-Learn, pytorch, xgboost, pyspark, ``` and others. I am based in the Austin Texas area. I am passionate about the data field, and always seeking to learn more and become better at what I do. Beyond my professional experience ([Resume](md/Resume.md)), I love to pursue other projects outside of work to hone my skillset and learn more about data. Here are some examples of different projects I have worked on:
+Hello, I am currently a <b>Senior Data Analyst in Test</b> at 2K Games. I am familiar with many different data technologies, such as ```SQL, Python, Databricks, Snowflake, Airflow,Pandas, Scikit-Learn, pytorch, xgboost, pyspark, ``` and I am based in the Austin Texas area. I am passionate about the data field, and always seeking to learn more and become better at what I do. Beyond my professional experience ([Resume](md/Resume.md)), I love to pursue other projects outside of work to hone my skillset and learn more about data. Here are some examples of different projects I have worked on:
 
 ***
 <br>
